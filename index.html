@@ -3,239 +3,402 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Gold — Computer Engineering Student | Personal Portfolio & Profile" />
-  <meta name="author" content="Gold" />
+  <meta name="description" content="Ghani Regina Gold B. San Luis — Computer Engineering Student | Personal Portfolio" />
+  <meta name="author" content="Ghani Regina Gold B. San Luis" />
   <title>Gold · Portfolio</title>
-  
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="style.css">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
+  <!-- ── CUSTOM CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
 
-<div id="loader">
-  <div class="loader-name">GOLD</div>
-  <div class="loader-bar-wrap">
-    <div class="loader-bar"></div>
+  <!-- ── PAGE LOADER ── -->
+  <div id="loader">
+    <div class="loader-name">GOLD</div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
   </div>
+
+  <!-- ── BACKGROUND GRID ── -->
+  <div class="bg-grid"></div>
+
+  <!-- ════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════ -->
+  <nav>
+    <a href="#hero" class="nav-logo">GOLD<span></span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#interests">Interests</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-letter">G</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">// Personal Portfolio &nbsp;·&nbsp; BS Computer Engineering</p>
+      <h1 class="hero-name">
+        <span class="line1">Hello, I'm</span>
+        <span class="line2">Gold.</span>
+      </h1>
+      <p class="hero-desc">
+        A passionate <strong style="color:var(--g3)">Computer Engineering student</strong> at the
+        Polytechnic University of the Philippines, driven by the intersection of
+        hardware, software, and creative problem-solving.
+      </p>
+      <div class="hero-tags">
+        <span class="htag">&lt;html /&gt;</span>
+        <span class="htag">{ css }</span>
+        <span class="htag">// c-programming</span>
+        <span class="htag">⚡ electronics</span>
+      </div>
+      <div class="hero-ctas">
+        <a href="#about" class="cta-primary">View Profile</a>
+        <a href="#contact" class="cta-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      scroll down
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+
+  <!-- ════════════════════════════════
+       ABOUT / PERSONAL INFO
+  ════════════════════════════════ -->
+  <section class="wrap" id="about">
+    <p class="sec-label">// 01 &nbsp; about me</p>
+    <h2 class="sec-title">Personal Info</h2>
+
+    <div class="about-grid">
+
+      <!-- Left: Photo + Bio -->
+      <div class="about-left">
+        <div class="photo-wrap">
+
+<div class="photo-wrap">
+  <img src="C:\Users\Ghani Regina Gold\OneDrive\Desktop\SAN LUIS_WMS\2. PERSONAL WEBSITE\gold.jpg" alt="Ghani Regina Gold B. San Luis" class="profile-photo" />
 </div>
-
-<div class="bg-grid"></div>
-
-<nav>
-  <a href="#hero" class="nav-logo">GOLD<span></span></a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#interests">Interests</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
-
-<section id="hero">
-  <div class="hero-bg-letter">G</div>
-  <div class="hero-content">
-    <p class="hero-eyebrow">// Personal Profile &nbsp;·&nbsp; Activity No. 1</p>
-    <h1 class="hero-name">
-      <span class="line1">Hello, I'm</span>
-      <span class="line2">Gold.</span>
-    </h1>
-    <p class="hero-desc">
-      A passionate <strong style="color:var(--g3)">Computer Engineering student</strong> at PUP
-      who loves turning ideas into reality through code, circuits, and creative problem-solving.
-    </p>
-    <div class="hero-tags">
-      <span class="htag">&lt;html /&gt;</span>
-      <span class="htag">{ css }</span>
-      <span class="htag">// c-programming</span>
-      <span class="htag">⚡ electronics</span>
-    </div>
-    <div class="hero-ctas">
-      <a href="#about" class="cta-primary">View Profile</a>
-      <a href="#contact" class="cta-ghost">Get in Touch</a>
-    </div>
-  </div>
-  <div class="scroll-hint">
-    <div class="scroll-line"></div>
-    scroll down
-  </div>
-</section>
-
-<div class="gold-divider"></div>
-
-<section class="wrap" id="about">
-  <p class="sec-label">// 01 &nbsp; about me</p>
-  <h2 class="sec-title">Personal Info</h2>
-
-  <div class="about-grid">
-    <div class="about-bio">
-      <p>
-        I'm <strong>Gold</strong>, a 2nd year BS Computer Engineering student at the
-        <strong>Polytechnic University of the Philippines</strong>, based in Quezon City.
-      </p>
-      <p>
-        I'm driven by the intersection of <strong>hardware and software</strong> — from
-        designing circuits to building web interfaces. I believe great engineering is
-        both functional and beautiful.
-      </p>
-      <p>
-        When I'm not studying, you'll find me tinkering with microcontrollers,
-        exploring new frameworks, or watching the latest tech content online.
-      </p>
-    </div>
-
-    <div class="code-card">
-      <div class="code-card-header">
-        <div class="dot dot-r"></div>
-        <div class="dot dot-y"></div>
-        <div class="dot dot-g"></div>
-        <span class="code-card-title">gold_profile.json</span>
-      </div>
-      <div class="code-body">
-        <div class="code-line"><span class="code-key">"name"</span><span class="code-val">: <span class="code-str">"Gold"</span></span></div>
-        <div class="code-line"><span class="code-key">"age"</span><span class="code-val">: <span class="code-num">20</span></span></div>
-        <div class="code-line"><span class="code-key">"birthday"</span><span class="code-val">: <span class="code-str">"Jan 1, 2005"</span></span></div>
-        <div class="code-line"><span class="code-key">"nationality"</span><span class="code-val">: <span class="code-str">"Filipino"</span></span></div>
-        <div class="code-line"><span class="code-key">"city"</span><span class="code-val">: <span class="code-str">"Quezon City, PH"</span></span></div>
-        <div class="code-line"><span class="code-key">"email"</span><span class="code-val">: <span class="code-str">"gold@example.com"</span></span></div>
-        <div class="code-line"><span class="code-key">"phone"</span><span class="code-val">: <span class="code-str">"+63 912 345 6789"</span></span></div>
-        <div class="code-line"><span class="code-key">"program"</span><span class="code-val">: <span class="code-str">"BS CpE"</span></span></div>
-        <div class="code-line"><span class="code-key">"year_level"</span><span class="code-val">: <span class="code-num">2</span></span></div>
-        <div class="code-line"><span class="code-key">"status"</span><span class="code-val">: <span class="code-str" style="color:#3fb950">"active 🟢"</span></span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="gold-divider"></div>
-
-<section class="wrap wrap-alt" id="skills">
-  <p class="sec-label">// 02 &nbsp; skills</p>
-  <h2 class="sec-title">What I Know</h2>
-
-  <div class="skills-grid">
-    <div>
-      <p class="skill-cat-title">Technical</p>
-      <div class="skill-row">
-        <div class="skill-meta"><span>HTML &amp; CSS</span><span>85%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.85"></div></div>
-      </div>
-      <div class="skill-row">
-        <div class="skill-meta"><span>C Programming</span><span>75%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.75"></div></div>
-      </div>
-      <div class="skill-row">
-        <div class="skill-meta"><span>Python</span><span>70%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.70"></div></div>
-      </div>
-      <div class="skill-row">
-        <div class="skill-meta"><span>Circuit Design</span><span>65%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.65"></div></div>
-      </div>
-      <div class="skill-row">
-        <div class="skill-meta"><span>Arduino / Embedded</span><span>60%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.60"></div></div>
-      </div>
-    </div>
-    <div>
-      <p class="skill-cat-title">Soft Skills</p>
-      <div class="skill-row">
-        <div class="skill-meta"><span>Problem Solving</span><span>90%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.90"></div></div>
-      </div>
-      <div class="skill-row">
-        <div class="skill-meta"><span>Teamwork</span><span>88%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.88"></div></div>
-      </div>
-      <div class="skill-row">
-        <div class="skill-meta"><span>Communication</span><span>80%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.80"></div></div>
-      </div>
-      <div class="skill-row">
-        <div class="skill-meta"><span>Critical Thinking</span><span>85%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.85"></div></div>
-      </div>
-      <div class="skill-row">
-        <div class="skill-meta"><span>Time Management</span><span>76%</span></div>
-        <div class="bar-track"><div class="bar-fill" data-w="0.76"></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="gold-divider"></div>
-
-<section class="wrap" id="interests">
-  <p class="sec-label">// 03 &nbsp; interests</p>
-  <h2 class="sec-title">Hobbies &amp; Interests</h2>
-  <div class="interests-grid">
-    <div class="interest-card"><span class="interest-icon">💻</span><div class="interest-label">Web Development</div></div>
-    <div class="interest-card"><span class="interest-icon">⚡</span><div class="interest-label">Electronics</div></div>
-    <div class="interest-card"><span class="interest-icon">📷</span><div class="interest-label">Photography</div></div>
-    <div class="interest-card"><span class="interest-icon">🎮</span><div class="interest-label">Gaming</div></div>
-    <div class="interest-card"><span class="interest-icon">🏀</span><div class="interest-label">Basketball</div></div>
-    <div class="interest-card"><span class="interest-icon">🎵</span><div class="interest-label">Music</div></div>
-    <div class="interest-card"><span class="interest-icon">🤖</span><div class="interest-label">Robotics</div></div>
-    <div class="interest-card"><span class="interest-icon">📚</span><div class="interest-label">Tech Reading</div></div>
-  </div>
-</section>
-
-<div class="gold-divider"></div>
-
-<section class="wrap wrap-alt" id="education">
-  <p class="sec-label">// 04 &nbsp; education</p>
-  <h2 class="sec-title">Academic Journey</h2>
-  <div class="timeline">
-    <div class="tl-item">
-      <div class="tl-dot"></div>
-      <div class="tl-year">2023 — PRESENT</div>
-      <div class="tl-school">Polytechnic University of the Philippines</div>
-      <div class="tl-course">BS Computer Engineering · 2nd Year</div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-dot"></div>
-      <div class="tl-year">2019 — 2023</div>
-      <div class="tl-school">Your Senior High School</div>
-      <div class="tl-course">STEM Strand · With Honors</div>
-    </div>
-  </div>
-</section>
-
-<div class="gold-divider"></div>
-
-<section class="wrap" id="contact">
-  <p class="sec-label">// 05 &nbsp; contact</p>
-  <h2 class="sec-title">Get in Touch</h2>
-  <div class="contact-grid">
-    <div class="contact-info">
-      <p>Open to academic collaborations and project ideas. Drop a message!</p>
-      <div class="cinfo-row"><div class="cinfo-icon">📧</div><div class="cinfo-text"><small>Email</small><span>gold@example.com</span></div></div>
-      <div class="cinfo-row"><div class="cinfo-icon">📍</div><div class="cinfo-text"><small>Location</small><span>Quezon City, PH</span></div></div>
-    </div>
-
-    <div class="form-box">
-      <form action="#" method="post">
-        <div class="form-row-2">
-          <div class="field"><label for="fname">First Name</label><input type="text" id="fname" placeholder="Maria" required /></div>
-          <div class="field"><label for="lname">Last Name</label><input type="text" id="lname" placeholder="Santos" required /></div>
         </div>
-        <div class="field"><label for="email">Email</label><input type="email" id="email" placeholder="you@example.com" required /></div>
-        <button type="submit" class="btn-send">Send Message</button>
-      </form>
+
+        <div class="about-bio">
+          <p>
+            I'm <strong>Ghani Regina Gold B. San Luis</strong>, a Bachelor of Science
+            in Computer Engineering student at the
+            <strong>Polytechnic University of the Philippines</strong>,
+            Sta. Mesa, Manila.
+          </p>
+          <p>
+            I'm driven by the intersection of <strong>hardware and software</strong> — from
+            designing circuits to building web interfaces. I believe great engineering is
+            both functional and beautiful.
+          </p>
+          <p>
+            When I'm not studying, you'll find me exploring new technologies
+            or watching the latest tech content online.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: Code-style info card -->
+      <div class="code-card">
+        <div class="code-card-header">
+          <div class="dot dot-r"></div>
+          <div class="dot dot-y"></div>
+          <div class="dot dot-g"></div>
+          <span class="code-card-title">gold_profile.json</span>
+        </div>
+        <div class="code-body">
+          <div class="code-line">
+            <span class="code-key">"name"</span>
+            <span class="code-val">: <span class="code-str">"Ghani Regina Gold B. San Luis"</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"age"</span>
+            <span class="code-val">: <span class="code-num">21</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"birthday"</span>
+            <span class="code-val">: <span class="code-str">"February 02, 2004"</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"nationality"</span>
+            <span class="code-val">: <span class="code-str">"Filipino"</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"address"</span>
+            <span class="code-val">: <span class="code-str">"Anonas, Sta. Mesa, Manila"</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"email"</span>
+            <span class="code-val">: <span class="code-str">"goldsanluis@gmail.com"</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"phone"</span>
+            <span class="code-val">: <span class="code-str">"+63 994 518 3733"</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"program"</span>
+            <span class="code-val">: <span class="code-str">"BS Computer Engineering"</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"university"</span>
+            <span class="code-val">: <span class="code-str">"PUP Sta. Mesa, Manila"</span></span>
+          </div>
+          <div class="code-line">
+            <span class="code-key">"status"</span>
+            <span class="code-val">: <span class="code-str" style="color:#3fb950">"active 🟢"</span></span>
+          </div>
+        </div>
+      </div>
+
     </div>
-  </div>
-</section>
+  </section>
 
-<footer>
-  <div class="foot-brand">GOLD<span></span></div>
-  <div class="foot-copy">© 2026 Gold · <span>BSCPE student</span></div>
-</footer>
+  <div class="gold-divider"></div>
 
-<script src="script.js"></script>
+  <!-- ════════════════════════════════
+       COURSES TAKEN
+  ════════════════════════════════ -->
+  <section class="wrap wrap-alt" id="courses">
+    <p class="sec-label">// 02 &nbsp; academic courses</p>
+    <h2 class="sec-title">Courses Taken</h2>
+
+    <div class="courses-grid">
+
+      <!-- 1st Year 1st Sem -->
+      <div class="course-block">
+        <div class="course-block-header">
+          <span class="course-year">1st Year · 1st Semester</span>
+        </div>
+        <ul class="course-list">
+          <li><span class="course-code">MATH 101</span><span class="course-name">Calculus 1</span></li>
+          <li><span class="course-code">CHEM 015</span><span class="course-name">Chemistry for Engineers</span></li>
+          <li><span class="course-code">CMPE 101</span><span class="course-name">Computer Engineering as a Discipline</span></li>
+          <li><span class="course-code">CMPE 102</span><span class="course-name">Programming Logic and Design</span></li>
+          <li><span class="course-code">GEED 004</span><span class="course-name">Mathematics in the Modern World</span></li>
+          <li><span class="course-code">GEED 007</span><span class="course-name">Science, Technology and Society</span></li>
+          <li><span class="course-code">GEED 001</span><span class="course-name">Understanding the Self</span></li>
+          <li><span class="course-code">PATHFIT 1</span><span class="course-name">Physical Activity Towards Health and Fitness 1</span></li>
+          <li><span class="course-code">CWTS/ROTC</span><span class="course-name">National Service Training Program</span></li>
+        </ul>
+      </div>
+
+      <!-- 1st Year 2nd Sem -->
+      <div class="course-block">
+        <div class="course-block-header">
+          <span class="course-year">1st Year · 2nd Semester</span>
+        </div>
+        <ul class="course-list">
+          <li><span class="course-code">MATH 103</span><span class="course-name">Calculus 2</span></li>
+          <li><span class="course-code">PHYS 013</span><span class="course-name">Physics for Engineers</span></li>
+          <li><span class="course-code">CMPE 103</span><span class="course-name">Object Oriented Programming</span></li>
+          <li><span class="course-code">STAT 012</span><span class="course-name">Engineering Data Analysis</span></li>
+          <li><span class="course-code">CMPE 104</span><span class="course-name">Discrete Mathematics</span></li>
+          <li><span class="course-code">GEED 005</span><span class="course-name">Purposive Communication</span></li>
+          <li><span class="course-code">CMPE 105</span><span class="course-name">Computer Hardware Fundamentals</span></li>
+          <li><span class="course-code">PATHFIT 2</span><span class="course-name">Physical Activity Towards Health and Fitness 2</span></li>
+          <li><span class="course-code">CWTS/ROTC 2</span><span class="course-name">National Service Training Program 2</span></li>
+        </ul>
+      </div>
+
+      <!-- 2nd Year 1st Sem -->
+      <div class="course-block">
+        <div class="course-block-header">
+          <span class="course-year">2nd Year · 1st Semester</span>
+        </div>
+        <ul class="course-list">
+          <li><span class="course-code">MATH 209</span><span class="course-name">Differential Equations</span></li>
+          <li><span class="course-code">GEED 006</span><span class="course-name">Art Appreciation</span></li>
+          <li><span class="course-code">CMPE 201</span><span class="course-name">Data Structures and Algorithms</span></li>
+          <li><span class="course-code">GEED 020</span><span class="course-name">Politics, Governance and Citizenship</span></li>
+          <li><span class="course-code">ELEN 012</span><span class="course-name">Fundamentals of Electrical Circuits</span></li>
+          <li><span class="course-code">GEED 037</span><span class="course-name">Buhay at mga Sinulat ni Rizal</span></li>
+          <li><span class="course-code">GEED 032</span><span class="course-name">Filipinolohiya at Pambansang Kaunlaran</span></li>
+          <li><span class="course-code">PATHFIT 3</span><span class="course-name">Physical Activity Towards Health and Fitness 3</span></li>
+        </ul>
+      </div>
+
+      <!-- UE Caloocan 1st Year 1st Sem -->
+      <div class="course-block">
+        <div class="course-block-header">
+          <span class="course-year">UE Caloocan · 1st Year, 1st Semester</span>
+        </div>
+        <ul class="course-list">
+          <li><span class="course-code">MLC 1101</span><span class="course-name">Literacy / Civic Welfare / Military Science 1</span></li>
+          <li><span class="course-code">NCE 1201</span><span class="course-name">Engineering Drawing and Plans</span></li>
+          <li><span class="course-code">NCH 1101</span><span class="course-name">Chemistry for Engineers Lecture</span></li>
+          <li><span class="course-code">NCH 1102</span><span class="course-name">Chemistry for Engineers Laboratory</span></li>
+          <li><span class="course-code">NMA 1101</span><span class="course-name">Calculus 1</span></li>
+          <li><span class="course-code">PPE 1101</span><span class="course-name">Physical Education 1</span></li>
+          <li><span class="course-code">ZGE 1104</span><span class="course-name">Mathematics in the Modern World</span></li>
+          <li><span class="course-code">ZGE 1108</span><span class="course-name">Understanding the Self</span></li>
+        </ul>
+      </div>
+
+      <!-- UE Caloocan 1st Year 2nd Sem -->
+      <div class="course-block">
+        <div class="course-block-header">
+          <span class="course-year">UE Caloocan · 1st Year, 2nd Semester</span>
+        </div>
+        <ul class="course-list">
+          <li><span class="course-code">MLC 1102</span><span class="course-name">Literacy / Civic Welfare / Military Science 2</span></li>
+          <li><span class="course-code">NCE 1101</span><span class="course-name">Civil Engineering Orientation</span></li>
+          <li><span class="course-code">NCE 2101</span><span class="course-name">Computer-Aided Drafting</span></li>
+          <li><span class="course-code">NMA 1201</span><span class="course-name">Calculus 2</span></li>
+          <li><span class="course-code">NPH 1201</span><span class="course-name">Physics for Engineers Lecture</span></li>
+          <li><span class="course-code">NPH 1202</span><span class="course-name">Physics for Engineers Laboratory</span></li>
+          <li><span class="course-code">PPE 1102</span><span class="course-name">Physical Education 2</span></li>
+          <li><span class="course-code">ZGE 1102</span><span class="course-name">The Contemporary World</span></li>
+          <li><span class="course-code">ZGE 1106</span><span class="course-name">Readings in Philippine History</span></li>
+          <li><span class="course-code">ZGE 1107</span><span class="course-name">Science, Technology, and Society</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+
+  <!-- ════════════════════════════════
+       INTERESTS & HOBBIES
+  ════════════════════════════════ -->
+  <section class="wrap" id="interests">
+    <p class="sec-label">// 03 &nbsp; interests</p>
+    <h2 class="sec-title">Hobbies &amp; Interests</h2>
+
+    <div class="interests-grid">
+      <div class="interest-card"><span class="interest-icon">💻</span><div class="interest-label">Web Development</div></div>
+      <div class="interest-card"><span class="interest-icon">⚡</span><div class="interest-label">Electronics</div></div>
+      <div class="interest-card"><span class="interest-icon">📷</span><div class="interest-label">Photography</div></div>
+      <div class="interest-card"><span class="interest-icon">🎮</span><div class="interest-label">Gaming</div></div>
+      <div class="interest-card"><span class="interest-icon">🏀</span><div class="interest-label">Basketball</div></div>
+      <div class="interest-card"><span class="interest-icon">🎵</span><div class="interest-label">Music</div></div>
+      <div class="interest-card"><span class="interest-icon">🤖</span><div class="interest-label">Robotics</div></div>
+      <div class="interest-card"><span class="interest-icon">📚</span><div class="interest-label">Tech Reading</div></div>
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+
+  <!-- ════════════════════════════════
+       EDUCATION TIMELINE
+  ════════════════════════════════ -->
+  <section class="wrap wrap-alt" id="education">
+    <p class="sec-label">// 04 &nbsp; education</p>
+    <h2 class="sec-title">Academic Journey</h2>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2024 — PRESENT</div>
+        <div class="tl-school">Polytechnic University of the Philippines</div>
+        <div class="tl-course">Bachelor of Science in Computer Engineering</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2023 — 2024</div>
+        <div class="tl-school">University of the East — Caloocan</div>
+        <div class="tl-course">Bachelor of Science in Civil Engineering · 1st Year</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2021 — 2023</div>
+        <div class="tl-school">Senior High School</div>
+        <div class="tl-course">Humanities and Social Sciences Strand</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2017 — 2021</div>
+        <div class="tl-school">Junior High School</div>
+        <div class="tl-course">General Education</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2011 — 2017</div>
+        <div class="tl-school">Elementary School</div>
+        <div class="tl-course">General Education</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+
+  <!-- ════════════════════════════════
+       CONTACT (info only, no form)
+  ════════════════════════════════ -->
+  <section class="wrap" id="contact">
+    <p class="sec-label">// 05 &nbsp; contact</p>
+    <h2 class="sec-title">Get in Touch</h2>
+
+    <p class="contact-tagline">
+      Open to academic collaborations, project ideas, and new connections.
+      Feel free to reach out anytime.
+    </p>
+
+    <div class="contact-cards">
+      <div class="contact-card">
+        <div class="cc-icon">📧</div>
+        <div class="cc-text">
+          <small>Email</small>
+          <a href="mailto:goldsanluis@gmail.com">goldsanluis@gmail.com</a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon">📱</div>
+        <div class="cc-text">
+          <small>Phone</small>
+          <span>+63 994 518 3733</span>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon">📍</div>
+        <div class="cc-text">
+          <small>Location</small>
+          <span>Sta. Mesa, Manila, Philippines</span>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon">🎓</div>
+        <div class="cc-text">
+          <small>University</small>
+          <span>Polytechnic University of the Philippines</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════
+       FOOTER
+  ════════════════════════════════ -->
+  <footer>
+    <div class="foot-brand">GOLD</div>
+    <p class="foot-copy">
+      Copyright &copy; 2025 &nbsp;<span>Ghani Regina Gold B. San Luis</span>
+      &nbsp;·&nbsp;
+      <span>Polytechnic University of the Philippines</span>
+    </p>
+  </footer>
+
+  <!-- External JavaScript — always at the bottom -->
+  <script src="script.js"></script>
+
 </body>
 </html>
